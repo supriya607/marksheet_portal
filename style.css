@@ -1,0 +1,105 @@
+/* General Layout */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 40px 0;
+    color: #333;
+}
+
+/* Marksheet Box */
+.marksheet-container {
+    background: #fff;
+    width: 700px;
+    margin: 0 auto;
+    padding: 40px;
+    border: 2px solid #2c3e50;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Header Section */
+.marksheet-header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #2c3e50;
+    letter-spacing: 2px;
+}
+
+.marksheet-header p {
+    margin: 5px 0 20px 0;
+    font-style: italic;
+    color: #7f8c8d;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Student Details */
+.student-info {
+    text-align: left;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+/* Table Design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #2c3e50;
+}
+
+.highlight-row {
+    background-color: #fcfcfc;
+    font-weight: bold;
+}
+
+/* Status Colors */
+.pass-text { color: #27ae60; }
+.fail-text { color: #e74c3c; }
+
+/* Buttons */
+.action-buttons {
+    margin-top: 20px;
+}
+
+.btn-print, .btn-download {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.btn-print { background-color: #3498db; color: white; }
+.btn-download { background-color: #27ae60; color: white; }
+
+.footer-links {
+    margin-top: 30px;
+}
+
+.footer-links a {
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+/* Hide buttons and background during Print */
+@media print {
+    body { background: none; padding: 0; }
+    .marksheet-container { box-shadow: none; border: 2px solid #000; width: 100%; }
+    .action-buttons, .footer-links { display: none; }
+}
